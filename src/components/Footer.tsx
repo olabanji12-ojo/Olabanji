@@ -22,27 +22,27 @@ export const Footer: React.FC = () => {
   ];
 
   return (
-    <footer className="pt-20 pb-12 px-4 sm:px-6 border-t border-white/10 relative overflow-hidden bg-[#06070a]">
+    <footer className="pt-14 sm:pt-20 pb-8 sm:pb-12 px-4 sm:px-6 border-t border-white/10 relative overflow-x-clip bg-[#06070a]">
       <div className="max-w-6xl mx-auto">
         {/* Main Footer Row */}
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-12 pb-16 border-b border-white/10 items-start">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-12 gap-8 sm:gap-12 pb-10 sm:pb-16 border-b border-white/10 items-start">
           
           {/* Left: Giant Name Display */}
-          <div className="md:col-span-6">
-            <h2 className="font-display font-black text-4xl sm:text-6xl text-white tracking-tight uppercase leading-none">
+          <div className="sm:col-span-2 md:col-span-6">
+            <h2 className="font-display font-black text-3xl sm:text-5xl md:text-6xl text-white tracking-tight uppercase leading-none">
               OLABANJI<br />OJO
             </h2>
-            <p className="font-mono text-xs text-neutral-400 mt-4 max-w-sm">
+            <p className="font-mono text-xs text-neutral-400 mt-3 sm:mt-4 max-w-sm">
               Full Stack Engineer & Educator crafting scalable systems and high-capacity digital products.
             </p>
           </div>
 
           {/* Middle: Socials */}
           <div className="md:col-span-3">
-            <h4 className="text-xs font-mono font-bold tracking-widest text-neutral-400 uppercase mb-4">
+            <h4 className="text-[11px] sm:text-xs font-mono font-bold tracking-widest text-neutral-400 uppercase mb-3 sm:mb-4">
               // SOCIAL
             </h4>
-            <ul className="space-y-2.5 font-mono text-sm">
+            <ul className="space-y-2.5 font-mono text-xs sm:text-sm">
               <li>
                 <a
                   href="https://github.com/olabanji12-ojo"
@@ -81,19 +81,19 @@ export const Footer: React.FC = () => {
 
           {/* Right: Contact details */}
           <div className="md:col-span-3">
-            <h4 className="text-xs font-mono font-bold tracking-widest text-neutral-400 uppercase mb-4">
+            <h4 className="text-[11px] sm:text-xs font-mono font-bold tracking-widest text-neutral-400 uppercase mb-3 sm:mb-4">
               // CONTACT
             </h4>
-            <div className="space-y-2 font-mono text-sm text-neutral-300">
+            <div className="space-y-2 font-mono text-xs sm:text-sm text-neutral-300">
               <p>
-                <a href={`mailto:${personalInfo.email}`} className="hover:text-fuchsia-400 transition-colors">
+                <a href={`mailto:${personalInfo.email}`} className="hover:text-fuchsia-400 transition-colors break-all">
                   {personalInfo.email}
                 </a>
               </p>
               <p className="text-neutral-400 text-xs">Lagos, Nigeria • Remote Global</p>
               <button
                 onClick={scrollToTop}
-                className="mt-4 inline-flex items-center gap-2 text-xs font-mono text-neutral-400 hover:text-white transition-colors"
+                className="mt-3 sm:mt-4 inline-flex items-center gap-2 text-xs font-mono text-neutral-400 hover:text-white transition-colors"
               >
                 <ArrowUp className="w-3.5 h-3.5" />
                 Back to Top
@@ -103,24 +103,24 @@ export const Footer: React.FC = () => {
         </div>
 
         {/* Real Tech Stack Badges Strip */}
-        <div className="pt-10 flex flex-col md:flex-row items-center justify-between gap-6">
-          <div className="flex flex-wrap items-center justify-center gap-2.5">
+        <div className="pt-8 sm:pt-10 flex flex-col md:flex-row items-center justify-between gap-6">
+          <div className="flex flex-wrap items-center justify-center gap-2">
             {techStackIcons.map((tech) => {
               const IconComp = tech.icon;
               return (
                 <div
                   key={tech.name}
-                  className={`flex items-center gap-2 px-3 py-1.5 rounded-xl border backdrop-blur-md transition-all duration-300 hover:scale-110 ${tech.color}`}
+                  className={`flex items-center gap-1.5 px-2.5 py-1 sm:px-3 sm:py-1.5 rounded-lg sm:rounded-xl border backdrop-blur-md transition-all duration-300 hover:scale-105 ${tech.color}`}
                   title={tech.name}
                 >
-                  <IconComp className="w-4 h-4" />
-                  <span className="font-mono text-xs font-semibold">{tech.name}</span>
+                  <IconComp className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
+                  <span className="font-mono text-[10px] sm:text-xs font-semibold">{tech.name}</span>
                 </div>
               );
             })}
           </div>
 
-          <div className="text-xs font-mono text-neutral-500 whitespace-nowrap">
+          <div className="text-[11px] sm:text-xs font-mono text-neutral-500 text-center sm:text-right">
             © {new Date().getFullYear()} Olabanji Ojo. Crafted with precision & capacity.
           </div>
         </div>
