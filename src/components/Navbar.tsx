@@ -67,8 +67,8 @@ export const Navbar: React.FC<NavbarProps> = ({ onContactClick }) => {
             onClick={(e) => handleNavClick(e, '#hero')}
             className="flex items-center gap-2.5 group"
           >
-            <div className="w-8 h-8 rounded-full bg-gradient-to-tr from-fuchsia-600 to-violet-500 flex items-center justify-center text-white font-black text-xs tracking-wider shadow-[0_0_15px_rgba(217,70,239,0.5)] group-hover:scale-105 transition-transform">
-              OO
+            <div className="w-8 h-8 rounded-full overflow-hidden border border-fuchsia-500/40 shadow-[0_0_15px_rgba(217,70,239,0.5)] group-hover:scale-105 transition-transform flex items-center justify-center bg-black">
+              <img src="/favicon.png" alt="Banji Logo" className="w-full h-full object-cover" />
             </div>
             <div className="flex flex-col">
               <span className="font-display font-bold text-sm sm:text-base tracking-wider text-white group-hover:text-fuchsia-400 transition-colors">
